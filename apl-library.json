@@ -1,0 +1,20 @@
+{
+  "name": "fiddle",
+  "package": "fiddle",
+  "version": "1.0.0",
+  "title": "مكتبة fiddle — مكتبة fiddle للغة APL للغة APL",
+  "description": "مكتبة fiddle للغة APL. كلمات عربية للغة APL تلف حزمة fiddle.",
+  "entry": "fiddle_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fiddle"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fiddle"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fiddle"
+}
